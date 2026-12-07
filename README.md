@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF5C8A&center=true&vCenter=true&width=560&lines=cute+but+make+it+code+%F0%9F%92%85" alt="typing" />
 
+**студентка НИТУ МИСИС** · Python · Java · C++ · JavaScript · React
 
 </div>
 
@@ -37,10 +38,8 @@
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/yEktkaaGsDvYQ/giphy.gif" width="250" alt="поросёнок в одеяльце" />
-<img src="https://media.giphy.com/media/aFPNqDIErH68w/giphy.gif" width="250" alt="поросёнок на травке" />
-
-<i>🐷 мои менеджеры по милоте и дерзости 🐷</i>
+<img src="https://media.giphy.com/media/yEktkaaGsDvYQ/giphy.gif" width="200" alt="поросёнок в одеяльце" />
+<img src="https://media.giphy.com/media/N6qooOEjfnTq0/giphy.gif" width="200" alt="поросёнок на травке" />
 
 </div>
 
