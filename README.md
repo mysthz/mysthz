@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF5C8A&center=true&vCenter=true&width=560&lines=%E2%9C%A8+hi%2C+i%E2%80%99m+maria+%E2%9C%A8;cute+but+make+it+code+%F0%9F%92%85" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF5C8A&center=true&vCenter=true&width=560&lines=cute+but+make+it+code+%F0%9F%92%85" alt="typing" />
 
 **студентка НИТУ МИСИС** · Python · Java · C++ · JavaScript · React
 
