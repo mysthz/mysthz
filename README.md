@@ -23,11 +23,7 @@
 
 ---
 
-<h2 align="center">🔥 правила моего профиля 🔥</h2>
-
 <div align="center">
-
-**1.** розовый — это сила 🩷 &nbsp;·&nbsp; **2.** код должен быть красивым ✨ &nbsp;·&nbsp; **3.** поросята всегда правы 🐷
 
 <a href="https://streak-stats.demolab.com?user=mysthz">
   <picture>
