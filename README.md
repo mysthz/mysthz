@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&customColorList=2&text=MARIA&fontSize=58&fontAlignY=36&desc=cute%20but%20make%20it%20bold&descHeight=60&descAlignY=66&descSize=17" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&customColorList=0&text=MARIA&fontSize=58&fontAlignY=36&desc=cute%20but%20make%20it%20bold&descHeight=60&descAlignY=66&descSize=17" alt="header" />
 
 <div align="center">
 
@@ -57,4 +57,4 @@
   <img alt="contribution snake" src="https://raw.githubusercontent.com/mysthz/mysthz/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=2" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=0" alt="footer" />
