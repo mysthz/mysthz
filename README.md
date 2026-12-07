@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&customColorList=0&text=MARIA&fontSize=58&fontAlignY=36&desc=cute%20but%20make%20it%20bold&descHeight=60&descAlignY=66&descSize=17" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=gradient&customColorList=0&text=MARIA&fontSize=58&fontAlignY=45" alt="header" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF5C8A&center=true&vCenter=true&width=560&lines=%E2%9C%A8+hi%2C+i%E2%80%99m+maria+%E2%9C%A8;%D0%BC%D0%B8%D0%BB%D0%B0%D1%8F%2C+%D0%BD%D0%BE+%D0%B4%D0%B5%D1%80%D0%B7%D0%BA%D0%B0%D1%8F+%F0%9F%94%A5;cute+but+make+it+code+%F0%9F%92%85" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF5C8A&center=true&vCenter=true&width=560&lines=%E2%9C%A8+hi%2C+i%E2%80%99m+maria+%E2%9C%A8;cute+but+make+it+code+%F0%9F%92%85" alt="typing" />
 
 **студентка НИТУ МИСИС** · Python · Java · C++ · JavaScript · React
 
